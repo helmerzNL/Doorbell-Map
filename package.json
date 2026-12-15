@@ -13,10 +13,10 @@
   },
   "license": "UNLICENSED",
   "dependencies": {
-    "@simplewebauthn/browser": "^14.0.0",
-    "@simplewebauthn/server": "^14.1.0",
+    "@simplewebauthn/browser": "^14.2.0",
+    "@simplewebauthn/server": "^14.2.0",
     "express": "^5.3.0",
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "jspdf": "^4.2.1",
     "leaflet": "^1.9.4",
     "otpauth": "^9.6.0",
